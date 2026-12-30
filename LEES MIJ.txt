@@ -1,0 +1,22 @@
+VexNexa website - klaar om te uploaden
+
+Dit is de volledige website als losse bestanden (HTML, CSS, JavaScript, afbeeldingen).
+Er is geen installatie of build nodig.
+
+Uploaden:
+  Zet de INHOUD van deze map in de hoofdmap van de webhosting (vaak public_html of www),
+  zodat index.html direct in die hoofdmap staat. Of upload VexNexa-website-live.zip en pak
+  hem daar uit.
+
+Testen op de computer: dubbelklik op index.html.
+
+Zoekmachines (SEO):
+  - Elke pagina heeft een titel, beschrijving, vaste link en deelafbeelding.
+  - sitemap.xml en robots.txt staan in de hoofdmap.
+  - De vaste links gaan uit van het adres https://vexnexa.com. Komt de site op een ander
+    adres, vervang dan "https://vexnexa.com" in de zeven .html-bestanden, sitemap.xml en
+    robots.txt.
+
+Let op:
+  - Het contactformulier verstuurt via de externe dienst FormSubmit.
+  - De foto's zijn AI-beelden.
